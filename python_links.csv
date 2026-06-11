@@ -1,0 +1,214 @@
+Text,URL
+Skip to content,#content
+▼ Close,#python-network
+Python,/
+PSF,https://www.python.org/psf/
+Docs,https://docs.python.org
+PyPI,https://pypi.org/
+Jobs,/jobs/
+Community,/community/
+▲ The Python Network,#top
+,/
+Donate,https://donate.python.org/
+≡ Menu,#site-map
+A A,#
+Smaller,javascript:;
+Larger,javascript:;
+Reset,javascript:;
+Socialize,#
+LinkedIn,https://www.linkedin.com/company/python-software-foundation/
+Mastodon,https://fosstodon.org/@ThePSF
+Chat on IRC,/community/irc/
+Twitter,https://twitter.com/ThePSF
+About,/about/
+Applications,/about/apps/
+Quotes,/about/quotes/
+Getting Started,/about/gettingstarted/
+Help,/about/help/
+Python Brochure,http://brochure.getpython.info/
+Downloads,/downloads/
+All releases,/downloads/
+Source code,/downloads/source/
+Windows,/downloads/windows/
+macOS,/downloads/macos/
+Android,/downloads/android/
+Other Platforms,/download/other/
+License,https://docs.python.org/3/license.html
+Alternative Implementations,/download/alternatives
+Documentation,/doc/
+Docs,/doc/
+Audio/Visual Talks,/doc/av
+Beginner's Guide,https://wiki.python.org/moin/BeginnersGuide
+FAQ,https://docs.python.org/3/faq/
+Non-English Docs,https://translations.python.org/
+PEP Index,https://peps.python.org
+Python Books,https://wiki.python.org/moin/PythonBooks
+Python Essays,/doc/essays/
+Community,/community/
+Diversity,/community/diversity/
+Mailing Lists,/community/lists/
+IRC,/community/irc/
+Forums,/community/forums/
+PSF Annual Impact Report,/psf/annual-report/2024/
+Python Conferences,/community/workshops/
+Special Interest Groups,/community/sigs/
+Python Logo,/community/logos/
+Python Wiki,https://wiki.python.org/moin/
+Code of Conduct,/psf/conduct/
+Community Awards,/community/awards
+Get Involved,/psf/get-involved/
+Shared Stories,/psf/community-stories/
+Success Stories,/success-stories/
+Arts,/success-stories/category/arts/
+Business,/success-stories/category/business/
+Education,/success-stories/category/education/
+Engineering,/success-stories/category/engineering/
+Government,/success-stories/category/government/
+Scientific,/success-stories/category/scientific/
+Software Development,/success-stories/category/software-development/
+News,/blogs/
+Python News,/blogs/
+PSF Newsletter,/psf/newsletter/
+PSF News,http://pyfound.blogspot.com/
+PyCon US News,http://pycon.blogspot.com/
+News from the Community,http://planetpython.org/
+Events,/events/
+Python Events,/events/python-events/
+User Group Events,/events/python-user-group/
+Python Events Archive,/events/python-events/past/
+User Group Events Archive,/events/python-user-group/past/
+Submit an Event,https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event
+>_ Launch Interactive Shell,/shell/
+More about simple math functions in Python 3,http://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator
+More about lists in Python 3,//docs.python.org/3/tutorial/introduction.html#lists
+More control flow tools in Python 3,//docs.python.org/3/tutorial/controlflow.html
+More about defining functions in Python 3,//docs.python.org/3/tutorial/controlflow.html#defining-functions
+Whet your appetite,//docs.python.org/3/tutorial/
+Learn More,/doc/
+Start with our Beginner’s Guide,/about/gettingstarted/
+Python 3.14.6,/downloads/release/python-3146/
+docs.python.org,https://docs.python.org
+jobs.python.org,//jobs.python.org
+More,https://blog.python.org
+Python 3.14.6 and 3.13.14 are now available!,https://blog.python.org/2026/06/python-3146-31314/
+PSF Strategic Plan 2026 Draft: Open for Community Feedback,https://pyfound.blogspot.com/2026/06/psf-strategic-plan-2026-draft-open-for.html
+No Starch Press Humble Bundle: Grab a Deal and Support the PSF!,https://pyfound.blogspot.com/2026/06/no-starch-press-humble-bundle-grab-deal.html
+Python 3.15.0 beta 2 is here!,https://blog.python.org/2026/06/python-3150-beta-2/
+PSF Welcomes Hudson River Trading (HRT) as a Visionary Sponsor,https://pyfound.blogspot.com/2026/05/psf-welcomes-hudson-river-trading-hrt.html
+More,/events/calendars/
+Python for (Almost) Everything,/events/python-user-group/2170/
+PyCon Singapore 2026,/events/python-events/2173/
+Python Norte 2026,/events/python-events/2178/
+SciPy 2026,/events/python-events/2148/
+EuroPython 2026,/events/python-events/2141/
+More,/success-stories/
+Python programmability on Algorand makes the entire development lifecycle easier and means more affordable and efficient maintenance and upgrades going forward.,/success-stories/using-python-to-build-a-solution-for-instant-tokenized-real-estate-redemptions/
+Using Python to build a solution for instant tokenized real estate redemptions,/success-stories/using-python-to-build-a-solution-for-instant-tokenized-real-estate-redemptions/
+More,/about/apps
+Django,https://www.djangoproject.com/
+Pyramid,https://trypyramid.com/
+Bottle,https://bottlepy.org
+Tornado,https://www.tornadoweb.org/
+Flask,https://flask.palletsprojects.com/
+Litestar,https://litestar.dev/
+FastAPI,https://fastapi.tiangolo.com/
+tkInter,https://en.wikipedia.org/wiki/Tkinter
+PyGObject,https://pygobject.gnome.org/
+PyQt,https://riverbankcomputing.com/software/pyqt/intro
+PySide,https://wiki.qt.io/Qt_for_Python
+Kivy,https://kivy.org/
+wxPython,https://www.wxpython.org/
+DearPyGui,https://dearpygui.readthedocs.io/en/latest/
+PyTorch,https://pytorch.org/
+TensorFlow,https://www.tensorflow.org/
+scikit-learn,https://scikit-learn.org/
+Transformers,https://huggingface.co/docs/transformers/
+Anthropic,https://docs.anthropic.com/
+LangChain,https://langchain.com/
+SciPy,https://scipy.org/
+Pandas,https://pandas.pydata.org/
+IPython,https://ipython.org/
+Buildbot,https://buildbot.net/
+Trac,https://trac.edgewall.org/
+Roundup,https://www.roundup-tracker.org/
+Ansible,https://docs.ansible.com/
+Salt,https://saltproject.io/
+OpenStack,https://www.openstack.org/
+xonsh,https://xon.sh/
+Python Software Foundation,/psf/
+Learn more,/psf/
+Become a Member,/psf/membership/
+Donate to the PSF,/psf/donations/
+▲ Back to Top,#python-network
+About,/about/
+Applications,/about/apps/
+Quotes,/about/quotes/
+Getting Started,/about/gettingstarted/
+Help,/about/help/
+Python Brochure,http://brochure.getpython.info/
+Downloads,/downloads/
+All releases,/downloads/
+Source code,/downloads/source/
+Windows,/downloads/windows/
+macOS,/downloads/macos/
+Android,/downloads/android/
+Other Platforms,/download/other/
+License,https://docs.python.org/3/license.html
+Alternative Implementations,/download/alternatives
+Documentation,/doc/
+Docs,/doc/
+Audio/Visual Talks,/doc/av
+Beginner's Guide,https://wiki.python.org/moin/BeginnersGuide
+FAQ,https://docs.python.org/3/faq/
+Non-English Docs,https://translations.python.org/
+PEP Index,https://peps.python.org
+Python Books,https://wiki.python.org/moin/PythonBooks
+Python Essays,/doc/essays/
+Community,/community/
+Diversity,/community/diversity/
+Mailing Lists,/community/lists/
+IRC,/community/irc/
+Forums,/community/forums/
+PSF Annual Impact Report,/psf/annual-report/2024/
+Python Conferences,/community/workshops/
+Special Interest Groups,/community/sigs/
+Python Logo,/community/logos/
+Python Wiki,https://wiki.python.org/moin/
+Code of Conduct,/psf/conduct/
+Community Awards,/community/awards
+Get Involved,/psf/get-involved/
+Shared Stories,/psf/community-stories/
+Success Stories,/success-stories/
+Arts,/success-stories/category/arts/
+Business,/success-stories/category/business/
+Education,/success-stories/category/education/
+Engineering,/success-stories/category/engineering/
+Government,/success-stories/category/government/
+Scientific,/success-stories/category/scientific/
+Software Development,/success-stories/category/software-development/
+News,/blogs/
+Python News,/blogs/
+PSF Newsletter,/psf/newsletter/
+PSF News,http://pyfound.blogspot.com/
+PyCon US News,http://pycon.blogspot.com/
+News from the Community,http://planetpython.org/
+Events,/events/
+Python Events,/events/python-events/
+User Group Events,/events/python-user-group/
+Python Events Archive,/events/python-events/past/
+User Group Events Archive,/events/python-user-group/past/
+Submit an Event,https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event
+Contributing,/dev/
+Developer's Guide,https://devguide.python.org/
+Issue Tracker,https://github.com/python/cpython/issues
+python-dev list,https://mail.python.org/mailman/listinfo/python-dev
+Core Mentorship,/dev/core-mentorship/
+Report a Security Issue,/dev/security/
+▲ Back to Top,#python-network
+Help & General Contact,/about/help/
+Diversity Initiatives,/community/diversity/
+Submit Website Bug,https://github.com/python/pythondotorg/issues
+Status,https://status.python.org/
+Python Software Foundation,/psf-landing/
+Legal Statements,/about/legal/
+Privacy Notice,https://policies.python.org/python.org/Privacy-Notice/
